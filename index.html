@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алексей - Junior Technical Writer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__brand">
+                <span class="nav__name">Алексей</span>
+            </div>
+            <ul class="nav__menu">
+                <li><a href="#about" class="nav__link">Обо мне</a></li>
+                <li><a href="#skills" class="nav__link">Навыки</a></li>
+                <li><a href="#projects" class="nav__link">Проекты</a></li>
+                <li><a href="#blog" class="nav__link">Блог</a></li>
+                <li><a href="#contact" class="nav__link">Контакты</a></li>
+            </ul>
+            <button class="nav__toggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Привет! Я Алексей — начинающий технический писатель
+                </h1>
+                <p class="hero__subtitle">
+                    Создаю понятную документацию и руководства пользователя, 
+                    которые действительно помогают людям решать задачи
+                </p>
+                <div class="hero__actions">
+                    <a href="#projects" class="btn btn--primary">Посмотреть проекты</a>
+                    <a href="#contact" class="btn btn--outline">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section__title">Обо мне</h2>
+            <div class="about__content">
+                <div class="about__text">
+                    <p>
+                        Студент 4 курса RTU MIREA по направлению разработка ПО. 
+                        Интересуюсь техническим письмом и созданием понятной документации. 
+                    </p>
+                    <p>
+                        Мой переход из разработки в техническое письмо обусловлен 
+                        желанием помочь пользователям лучше понимать технологии. 
+                        Технический бэкграунд помогает мне создавать точную и полезную документацию.
+                    </p>
+                    <div class="about__highlights">
+                        <div class="highlight">
+                            <h4>Технический бэкграунд</h4>
+                            <p>Понимание разработки ПО</p>
+                        </div>
+                        <div class="highlight">
+                            <h4>Внимание к деталям</h4>
+                            <p>Точность и структурированность</p>
+                        </div>
+                        <div class="highlight">
+                            <h4>Фокус на пользователе</h4>
+                            <p>Документы, которые решают задачи</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section__title">Навыки</h2>
+            <div class="skills__grid">
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Инструменты документации</h3>
+                    <ul class="skill-category__list">
+                        <li>Markdown</li>
+                        <li>Confluence</li>
+                        <li>Notion</li>
+                        <li>Google Docs</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Технические навыки</h3>
+                    <ul class="skill-category__list">
+                        <li>REST API</li>
+                        <li>Git/GitHub</li>
+                        <li>HTML/CSS</li>
+                        <li>JSON/XML</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Дизайн и UX</h3>
+                    <ul class="skill-category__list">
+                        <li>Информационная архитектура</li>
+                        <li>User Journey Mapping</li>
+                        <li>Wireframing</li>
+                        <li>Figma basics</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category__title">Языки</h3>
+                    <ul class="skill-category__list">
+                        <li>Русский (родной)</li>
+                        <li>English (B2)</li>
+                        <li>Технический английский</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section__title">Проекты</h2>
+            <div class="projects__grid">
+                <div class="project-card">
+                    <div class="project-card__header">
+                        <span class="project-card__type">API Documentation</span>
+                        <h3 class="project-card__title">API Documentation Sample</h3>
+                    </div>
+                    <p class="project-card__description">
+                        Comprehensive documentation for REST API endpoints including 
+                        authentication, request/response examples, and error handling.
+                    </p>
+                    <div class="project-card__tools">
+                        <span class="tool-tag">Markdown</span>
+                        <span class="tool-tag">Postman</span>
+                        <span class="tool-tag">JSON</span>
+                    </div>
+                    <a href="#" class="btn btn--secondary project-card__btn">Посмотреть проект</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__header">
+                        <span class="project-card__type">User Manual</span>
+                        <h3 class="project-card__title">User Guide: Task Management App</h3>
+                    </div>
+                    <p class="project-card__description">
+                        Step-by-step guide for end users covering account setup, 
+                        task creation, team collaboration, and troubleshooting.
+                    </p>
+                    <div class="project-card__tools">
+                        <span class="tool-tag">Confluence</span>
+                        <span class="tool-tag">Screenshots</span>
+                        <span class="tool-tag">User Testing</span>
+                    </div>
+                    <a href="#" class="btn btn--secondary project-card__btn">Посмотреть проект</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__header">
+                        <span class="project-card__type">Technical Guide</span>
+                        <h3 class="project-card__title">Installation Guide: Development Environment</h3>
+                    </div>
+                    <p class="project-card__description">
+                        Detailed setup instructions for developers including prerequisites, 
+                        installation steps, and verification procedures.
+                    </p>
+                    <div class="project-card__tools">
+                        <span class="tool-tag">Markdown</span>
+                        <span class="tool-tag">Docker</span>
+                        <span class="tool-tag">Command Line</span>
+                    </div>
+                    <a href="#" class="btn btn--secondary project-card__btn">Посмотреть проект</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__header">
+                        <span class="project-card__type">Help Documentation</span>
+                        <h3 class="project-card__title">FAQ Section: Common Software Issues</h3>
+                    </div>
+                    <p class="project-card__description">
+                        Troubleshooting guide addressing frequent user problems 
+                        with clear solutions and preventive measures.
+                    </p>
+                    <div class="project-card__tools">
+                        <span class="tool-tag">Knowledge Base</span>
+                        <span class="tool-tag">User Analytics</span>
+                        <span class="tool-tag">Support Tickets</span>
+                    </div>
+                    <a href="#" class="btn btn--secondary project-card__btn">Посмотреть проект</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-card__header">
+                        <span class="project-card__type">Specification</span>
+                        <h3 class="project-card__title">Technical Requirements Document</h3>
+                    </div>
+                    <p class="project-card__description">
+                        Sample project specification with functional requirements, 
+                        technical constraints, and acceptance criteria.
+                    </p>
+                    <div class="project-card__tools">
+                        <span class="tool-tag">Notion</span>
+                        <span class="tool-tag">Miro</span>
+                        <span class="tool-tag">Stakeholder Interviews</span>
+                    </div>
+                    <a href="#" class="btn btn--secondary project-card__btn">Посмотреть проект</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section__title">Блог</h2>
+            <div class="blog__grid">
+                <article class="blog-card">
+                    <div class="blog-card__meta">
+                        <span class="blog-card__date">15 сентября 2025</span>
+                        <span class="blog-card__read-time">5 мин</span>
+                    </div>
+                    <h3 class="blog-card__title">Как структурировать техническую документацию</h3>
+                    <p class="blog-card__excerpt">
+                        Разбираем основные принципы организации информации в технических 
+                        документах для максимальной пользы читателей.
+                    </p>
+                    <a href="#" class="blog-card__link">Читать далее</a>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__meta">
+                        <span class="blog-card__date">22 августа 2025</span>
+                        <span class="blog-card__read-time">4 мин</span>
+                    </div>
+                    <h3 class="blog-card__title">5 принципов хорошего User Guide</h3>
+                    <p class="blog-card__excerpt">
+                        Простые правила создания пользовательских руководств, 
+                        которые действительно помогают решать задачи.
+                    </p>
+                    <a href="#" class="blog-card__link">Читать далее</a>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__meta">
+                        <span class="blog-card__date">8 августа 2025</span>
+                        <span class="blog-card__read-time">6 мин</span>
+                    </div>
+                    <h3 class="blog-card__title">Переход из разработки в техническое письмо</h3>
+                    <p class="blog-card__excerpt">
+                        Личный опыт смены профессионального фокуса и как технический 
+                        бэкграунд помогает в документировании.
+                    </p>
+                    <a href="#" class="blog-card__link">Читать далее</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section__title">Контакты</h2>
+            <div class="contact__content">
+                <div class="contact__info">
+                    <h3>Давайте обсудим ваш проект</h3>
+                    <p>Готов помочь создать понятную и полезную документацию для ваших продуктов.</p>
+                    
+                    <div class="contact__links">
+                        <a href="mailto:example@techwriter.ru" class="contact__link">
+                            📧 example@techwriter.ru
+                        </a>
+                        <a href="https://github.com/example" target="_blank" class="contact__link">
+                            🐙 GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/example" target="_blank" class="contact__link">
+                            💼 LinkedIn
+                        </a>
+                        <a href="https://t.me/example" target="_blank" class="contact__link">
+                            📱 Telegram
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact__form">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Имя</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Сообщение</label>
+                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full-width">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Алексей. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
